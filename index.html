@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>จอ LED ยักษ์ บางบัวทอง | มดงานการป้าย</title>
+<meta name="description" content="ขนาดจอ จำนวนคนเห็น สเปควิดีโอ และราคาลงโฆษณาจอ LED บางบัวทอง">
+<meta name="theme-color" content="#00241F">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="deck">
+
+  <!-- 1 ปก -->
+  <section class="slide s-cover" data-name="ปก" data-icon="power" aria-label="ปก">
+    <div class="photo" data-w="2400" data-h="1354"><img src="assets/night.jpg" alt="อาคารมดงานการป้ายพร้อมจอ LED ด้านหน้า ยามค่ำ"><div class="quadmask"><canvas class="quad"></canvas></div></div>
+    <div class="cover-text">
+      <h1>จอ LED ยักษ์<br>บางบัวทอง</h1>
+      <button class="btn big" id="power"><i data-i="power"></i><span>เปิดจอ</span></button>
+    </div>
+  </section>
+
+  <!-- 2 ขนาดจอ -->
+  <section class="slide s-size" data-name="ขนาดจอ" data-icon="size" aria-label="ขนาดจอ">
+    <div class="col">
+      <h2>ขนาดจอ</h2>
+      <p class="huge"><b id="areaNum">0.00</b><small>ตร.ม.</small></p>
+      <ul class="facts">
+        <li><i data-i="size"></i><span><b data-b="dim"></b>พื้นที่เม็ดไฟจริง ไม่รวมกรอบ</span></li>
+        <li><i data-i="pixels"></i><span><b data-b="res"></b>Full Color Outdoor</span></li>
+        <li><i data-i="person"></i><span><b data-b="tall"></b>เทียบคนสูง 1.70 ม.</span></li>
+        <li><i data-i="clock"></i><span><b data-b="hours"></b>เปิดจอทุกวัน</span></li>
+      </ul>
+    </div>
+    <div class="yard" id="yard">
+      <div class="wall" id="wall"><canvas class="glow"></canvas><canvas class="led"></canvas>
+        <span class="dim dim-w" data-b="wM"></span><span class="dim dim-h" data-b="hM"></span></div>
+      <svg class="man" viewBox="0 0 60 170" aria-hidden="true"><circle cx="30" cy="13" r="12"/><path d="M14 32q16-8 32 0l5 50-8 2-4-30-1 116H31V104h-2v66H22L21 54l-4 30-8-2z"/></svg>
+      <svg class="caricon" viewBox="0 0 440 150" aria-hidden="true"><path d="M8 112c-6-30 10-44 52-50l48-8C146 18 170 8 226 8c64 0 92 14 128 50 48 6 78 14 80 54l-8 14H18z"/><path class="win" d="M132 54c26-22 46-28 80-29v31zM224 25c46 0 66 8 92 32l-92-1z"/><circle cx="98" cy="118" r="31"/><circle cx="346" cy="118" r="31"/><circle class="win" cx="98" cy="118" r="14"/><circle class="win" cx="346" cy="118" r="14"/></svg>
+    </div>
+  </section>
+
+  <!-- 3 ทำเล -->
+  <section class="slide s-place" data-name="ทำเล" data-icon="pin" aria-label="ทำเล">
+    <div class="photo" data-w="2000" data-h="1125"><img src="assets/aerial.jpg" alt="ภาพมุมสูงจอ LED ริมถนนสายหลัก มีสะพานลอยอยู่ด้านหน้า">
+      <canvas class="quad"></canvas>
+      <svg viewBox="0 0 2000 1125" aria-hidden="true">
+        <path class="flow a" d="M1395 1125C1420 780 1425 420 1410 175"/>
+        <path class="flow b" d="M1432 175C1465 420 1490 760 1500 1125"/>
+        <path class="flow b" d="M0 1010C500 1040 1100 1045 2000 1062"/>
+        <path class="flow a" d="M0 962C420 935 640 905 820 850S1230 700 1310 610"/>
+        <rect class="ping" x="905" y="462" width="157" height="106" rx="4"/>
+      </svg>
+      <span class="tagpin" style="left:983px;top:452px"><i data-i="screen"></i>จอ LED</span>
+      <span class="tagpin low" style="left:900px;top:770px"><i data-i="bridge"></i>สะพานลอยหน้าจอ</span>
+    </div>
+    <svg class="beam" aria-hidden="true"><polygon/><polygon/></svg>
+    <figure class="works" id="works"><canvas></canvas><figcaption><span>ผลงานป้ายของเรา</span><b id="workName"></b><i id="workDots"></i></figcaption></figure>
+    <div class="placebar">
+      <h2>ติดถนนสายหลัก</h2>
+      <div class="roads" id="roads"></div>
+      <p class="src">ที่มา: กรมทางหลวง ปี 2564 ค่าเฉลี่ยตลอดสายทาง ไม่ใช่จำนวนรถที่ผ่านหน้าจอ</p>
+    </div>
+  </section>
+
+  <!-- 4 Eyeballs -->
+  <section class="slide s-eye" data-name="Eyeballs" data-icon="eye" aria-label="จำนวนคนเห็นจอ">
+    <canvas id="road"></canvas>
+    <div class="eyehead">
+      <h2>คนเห็นจอ</h2>
+      <p class="huge"><b id="eyeNum">0</b><small>คน/วัน</small></p>
+      <p class="sub"><span id="eyeMonth"></span> คน/เดือน</p>
+    </div>
+    <div class="eyewall" id="eyewall"><canvas class="glow"></canvas><canvas class="led"></canvas></div>
+    <div class="eyeside">
+      <div class="seg" id="speeds" role="group" aria-label="สภาพรถ"></div>
+      <dl>
+        <div><dt><i data-i="timer"></i>จออยู่ในสายตา</dt><dd><b id="vSec"></b> วินาที</dd></div>
+        <div><dt><i data-i="eye"></i>เห็นแบรนด์คุณ</dt><dd><b id="vSee"></b> คน/เดือน</dd></div>
+        <div><dt><i data-i="coin"></i>ตกคนละ</dt><dd><b id="vCost"></b> บาท</dd></div>
+      </dl>
+    </div>
+    <p class="src" data-b="eyeNote"></p>
+  </section>
+
+  <!-- 5 สเปค VDO -->
+  <section class="slide s-spec" data-name="สเปค VDO" data-icon="film" aria-label="สเปควิดีโอ">
+    <div class="col">
+      <h2>สเปค VDO</h2>
+      <ul class="spec" id="spec">
+        <li data-k="res"><i data-i="screen"></i><span><b data-b="vres"></b><em data-b="vbest"></em></span></li>
+        <li data-k="ratio"><i data-i="ratio"></i><span><b>16 : 9</b><em>แนวนอน</em></span></li>
+        <li data-k="len"><i data-i="timer"></i><span><b data-b="vlen"></b><em>ต่อ 1 คลิป</em></span></li>
+        <li data-k="file"><i data-i="file"></i><span><b>MP4 (H.264)</b><em data-b="vfile"></em></span></li>
+        <li data-k="text"><i data-i="type"></i><span><b data-b="vtext"></b><em data-b="vtext2"></em></span></li>
+        <li data-k="send"><i data-i="calendar"></i><span><b>ส่งก่อน 3 วันทำการ</b><em>ก่อนวันออนแอร์</em></span></li>
+      </ul>
+    </div>
+    <div class="try">
+      <div class="trywall" id="trywall"><canvas class="glow"></canvas><canvas class="led"></canvas></div>
+      <div class="tryform">
+        <label class="field"><i data-i="type"></i><input id="tryText" type="text" maxlength="40" placeholder="พิมพ์ข้อความ ลองขึ้นจอ" aria-label="พิมพ์ข้อความลองขึ้นจอ"></label>
+        <label class="btn" tabindex="0" id="tryLabel"><i data-i="upload"></i><span>ใส่คลิป/ภาพ</span><input id="tryFile" type="file" accept="video/*,image/*" hidden></label>
+        <button class="btn ghost" id="tryReset" hidden aria-label="เริ่มใหม่"><i data-i="reset"></i></button>
+      </div>
+      <p class="src" id="tryMsg" role="status">ไฟล์เล่นในเครื่องนี้เท่านั้น ไม่ถูกส่งออกไปไหน</p>
+    </div>
+  </section>
+
+  <!-- 6 รอบออกอากาศ -->
+  <section class="slide s-loop" data-name="รอบฉาย" data-icon="repeat" aria-label="รอบออกอากาศ">
+    <div class="ringbox"><canvas id="ring"></canvas><div class="ringmid"><b id="ringMin">0</b><span>นาทีที่</span></div></div>
+    <div class="col">
+      <h2>รอบฉาย</h2>
+      <div class="seg" id="lens" role="group" aria-label="ความยาวคลิป"></div>
+      <p class="huge"><b id="perDay"></b><small>ครั้ง/วัน</small></p>
+      <ul class="facts">
+        <li><i data-i="repeat"></i><span><b id="perHour"></b><em id="every"></em></span></li>
+        <li><i data-i="calendar"></i><span><b id="perMonth"></b>เปิดจอ <span data-b="hoursPlain"></span> ชม./วัน 30 วัน</span></li>
+        <li><i data-i="clock"></i><span><b>1 นาที ทุกชั่วโมง</b>เวลารวมเท่ากันทั้ง 15 และ 30 วิ</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7 ราคา -->
+  <section class="slide s-price" data-name="ราคา" data-icon="tag" aria-label="ราคา">
+    <h2>โปรเปิดจอ ต่อ 1 ราย</h2>
+    <div class="pricewall" id="pricewall"><canvas class="led"></canvas></div>
+    <p class="per"><b>บาท/เดือน</b><span id="vat"></span></p>
+    <p class="was"><s data-b="full"></s><span data-b="save"></span></p>
+    <ul class="pfacts">
+      <li><i data-i="repeat"></i><b data-b="pday"></b><span>คลิป 15 วินาที</span></li>
+      <li><i data-i="coin"></i><b data-b="pplay"></b><span>ต่อการฉาย 1 ครั้ง</span></li>
+      <li><i data-i="users"></i><b data-b="pbrand"></b><span>เต็มแล้วไม่รับเพิ่ม</span></li>
+      <li><i data-i="palette"></i><b>ค่าทำคลิป</b><span>คิดแยกต่างหาก</span></li>
+    </ul>
+  </section>
+
+  <!-- 8 จอง -->
+  <section class="slide s-book" data-name="จอง" data-icon="phone" aria-label="จองและติดต่อ">
+    <div class="bookwall" id="bookwall"><canvas class="glow"></canvas><canvas class="led"></canvas></div>
+    <ol class="steps">
+      <li><i data-i="search"></i><b>เช็คคิว</b><span>เลือกคลิป 15 หรือ 30 วิ</span></li>
+      <li><i data-i="pay"></i><b>มัดจำ 50%</b><span>ล็อกช่อง</span></li>
+      <li><i data-i="send"></i><b>ส่งคลิป</b><span>หรือให้เราทำให้</span></li>
+      <li><i data-i="tv"></i><b>ขึ้นจอ</b><span>ใน 5 วันทำการ</span></li>
+    </ol>
+    <div class="cta" id="cta"></div>
+  </section>
+</main>
+
+<nav id="bar" aria-label="ควบคุมสไลด์">
+  <button id="bPrev" aria-label="ก่อนหน้า"><i data-i="prev"></i></button>
+  <div id="dots"></div>
+  <button id="bNext" aria-label="ถัดไป"><i data-i="next"></i></button>
+  <span class="sep"></span>
+  <button id="bPlay" aria-label="เล่นอัตโนมัติ"><i data-i="play"></i></button>
+  <button id="bSound" aria-label="ปิดเสียง"><i data-i="sound"></i></button>
+  <button id="bFull" aria-label="เต็มจอ"><i data-i="full"></i></button>
+</nav>
+<button id="goNext" class="btn"><span>ถัดไป</span><i data-i="next"></i></button>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<script src="icons.js"></script>
+<script src="content.js"></script>
+<script src="sound.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
